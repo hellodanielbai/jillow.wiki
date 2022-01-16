@@ -1,3 +1,4 @@
+```json
 {
   entities: {
     listings: {
