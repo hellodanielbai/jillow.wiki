@@ -1,1 +1,19 @@
-frontend routes
+- /
+   - Splash
+- /login
+   - SessionForm
+- /signup
+   - SessionForm
+- /map
+   - ListingIndex
+      - ListingIndexItem
+- /users/:userId
+   - ProfileComponent
+   - ListingIndex
+      - ListingIndexItem
+- /listings/new
+   - ListingForm
+- /listings/:listingId
+   - ListingShow
+- /listings/:listingId/edit
+   - ListingForm
