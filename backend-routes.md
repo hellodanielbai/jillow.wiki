@@ -7,6 +7,7 @@
 ### `users`
 - `GET /api/users` - returns the user information
 - `POST /api/users` - sign up
+- `DELETE /api/users` - delete user
 ### `session`
 - `POST /api/session` - log in
 - `DELETE /api/session` - log out
