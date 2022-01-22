@@ -7,6 +7,7 @@
 ### `users`
 - `GET /api/users` - returns the user information
 - `POST /api/users` - sign up
+- `GET /api/users/:id` - show the user information
 - `DELETE /api/users` - delete user
 ### `session`
 - `POST /api/session` - log in
@@ -20,3 +21,6 @@
 ### `likes`
 - `POST /api/likes` - like a listing
 - `DELETE /api/likes/:id` - unlike a listing
+### `reviews`
+- `POST /api/reviews` - create a review for a listing
+- `DELETE /api/likes/:id` - delete a review for a listing
