@@ -23,4 +23,6 @@
 - `DELETE /api/likes/:id` - unlike a listing
 ### `reviews`
 - `POST /api/reviews` - create a review for a listing
+- `PATCH /api/reviews/:id` - edit a review for a listing
 - `DELETE /api/reviews/:id` - delete a review for a listing
+
