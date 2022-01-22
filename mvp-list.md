@@ -10,7 +10,7 @@ Jillow, a Zillow clone, is a real estate application that allows users to public
 ### 3. Listings (01/24/21, 2 days)
 - Logged in users can create/edit listings
 - Users can view listings
-### 4. Likes (01/26/21, 2 days)
+### 4. Likes/Reviews (01/26/21, 2 days)
 - Logged in users can 'like' listings
 - All likes are saved for each users
 ### 5. Map (01/28/21, 4 days)
